@@ -1,0 +1,19 @@
+info,"Welcome to Cord! > "
+wipe
+info,"This program you are using is written completely in Cord! > "
+wipe
+out,"Now uhh..."
+pause,2
+out,"Ya like jazz?"
+pause,0.2
+wipe
+info,"My bad... > "
+wipe
+info,"I am just messing around. > "
+create,vvar,"THIS!"
+out,"Around here in the program I created a variable called vvar!"
+info,"Never name a variable var so instead using something like vvar instead. (Also don't put the . but long in info or out commands as it breaks.)"
+wipe
+info,"Oh yeah. the variable content is \"",var["vvar"],"\""
+wipe
+out,"Anyways here is your terminal back :)"
